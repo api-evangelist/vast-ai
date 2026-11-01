@@ -1,4 +1,4 @@
-# Vast.ai (vast-ai)
+# Vast.ai
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,82 +66,154 @@
 
 Vast.ai is a decentralized GPU marketplace that matches buyers with 40+ datacenters and individual hosts renting out NVIDIA GPUs at market prices. It exposes a REST API, Python SDK, and vastai CLI for searching GPU offers, renting instances, attaching persistent volumes, and running serverless workloads across 68+ GPU types including H100, H200, B200, A100, and consumer RTX cards.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/vast-ai/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/vast-ai/refs/heads/main/apis.yml)
+**Areas:** Artificial Intelligence · Cloud · Compute · GPU · Machine Learning · Marketplace · Serverless
 
-## Scope
+## Vast.ai on APIs.io
 
-- **Type:** Index
-- **Position:** Producer
-- **Access:** 3rd-Party
+Everything profiled for Vast.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vast-ai/](https://apis.io/providers/vast-ai/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (11)
 
-- AI
-- Cloud
-- Compute
-- GPU
-- Machine Learning
-- Marketplace
-- Serverless
+- [Vast.ai REST API](https://apis.io/apis/vast-ai/rest-api/) — The Vast.ai REST API is the control plane for the GPU marketplace. It supports searching offers across hosts, renting and managing instances, configuring…
+- [Vast.ai Accounts API](https://apis.io/apis/vast-ai/vast-ai-accounts-api/) — The Accounts API from Vast.ai — 13 operation(s) for accounts.
+- [Vast.ai Billing API](https://apis.io/apis/vast-ai/vast-ai-billing-api/) — The Billing API from Vast.ai — 4 operation(s) for billing.
+- [Vast.ai Instances API](https://apis.io/apis/vast-ai/vast-ai-instances-api/) — The Instances API from Vast.ai — 14 operation(s) for instances.
+- [Vast.ai Machines API](https://apis.io/apis/vast-ai/vast-ai-machines-api/) — The Machines API from Vast.ai — 10 operation(s) for machines.
+- [Vast.ai Network Volumes API](https://apis.io/apis/vast-ai/vast-ai-network-volumes-api/) — The Network Volumes API from Vast.ai — 4 operation(s) for network volumes.
+- [Vast.ai Search API](https://apis.io/apis/vast-ai/vast-ai-search-api/) — The Search API from Vast.ai — 3 operation(s) for search.
+- [Vast.ai Serverless API](https://apis.io/apis/vast-ai/vast-ai-serverless-api/) — The Serverless API from Vast.ai — 9 operation(s) for serverless.
+- [Vast.ai Team API](https://apis.io/apis/vast-ai/vast-ai-team-api/) — The Team API from Vast.ai — 9 operation(s) for team.
+- [Vast.ai Templates API](https://apis.io/apis/vast-ai/vast-ai-templates-api/) — The Templates API from Vast.ai — 1 operation(s) for templates.
+- [Vast.ai Volumes API](https://apis.io/apis/vast-ai/vast-ai-volumes-api/) — The Volumes API from Vast.ai — 4 operation(s) for volumes.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-23
-- **Modified:** 2026-05-23
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### GraphQL (1)
 
-### Vast.ai REST API
+GraphQL schemas.
 
-The Vast.ai REST API is the control plane for the GPU marketplace. It supports searching offers across hosts, renting and managing instances, configuring machines and templates, attaching persistent volumes, managing serverless endpoints, and querying billing and usage. Authentication uses bearer tokens issued from the Keys management page.
+- [Moved to /providers/vast-ai/](https://apis.io/graphqls/vast-ai/vast-ai-graphql/)
 
-- **Human URL:** [https://docs.vast.ai/api/](https://docs.vast.ai/api/)
-- **Base URL:** `https://console.vast.ai/api/v0`
+#### MCP servers (1)
 
-#### Tags
+Model Context Protocol servers that expose the API to agents.
 
-- Billing
-- GPU
-- Instances
-- Marketplace
-- REST
-- Search
-- Serverless
-- Templates
-- Volumes
+- [vast-ai](https://apis.io/servers/vast-ai/vast-ai/)
 
-#### Properties
+#### Agentic access (1)
 
-- [Documentation](https://docs.vast.ai/api/)
-- [Authentication](https://docs.vast.ai/api/authentication)
-- [Postman Collection](collections/vast-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/vast-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Which operations an agent can call, which act, and which need a human in the loop.
 
-## Common Properties
+- [Vast Ai Agentic Access](https://apis.io/agentic-access/vast-ai/vast-ai-agentic-access/)
+
+#### Collections (11)
+
+Postman and Open Collection request collections.
+
+- [Vast.ai API](https://apis.io/collections/vast-ai/open-vast-ai/)
+- [Vast.ai Accounts API](https://apis.io/collections/vast-ai/open-vast-ai-accounts-api/)
+- [Vast.ai Accounts Billing API](https://apis.io/collections/vast-ai/open-vast-ai-billing-api/)
+- [Vast.ai Accounts Instances API](https://apis.io/collections/vast-ai/open-vast-ai-instances-api/)
+- [Vast.ai Accounts Machines API](https://apis.io/collections/vast-ai/open-vast-ai-machines-api/)
+- [Vast.ai Accounts Network Volumes API](https://apis.io/collections/vast-ai/open-vast-ai-network-volumes-api/)
+- [Vast.ai Accounts Search API](https://apis.io/collections/vast-ai/open-vast-ai-search-api/)
+- [Vast.ai Accounts Serverless API](https://apis.io/collections/vast-ai/open-vast-ai-serverless-api/)
+- [Vast.ai Accounts Team API](https://apis.io/collections/vast-ai/open-vast-ai-team-api/)
+- [Vast.ai Accounts Templates API](https://apis.io/collections/vast-ai/open-vast-ai-templates-api/)
+- [Vast.ai Accounts Volumes API](https://apis.io/collections/vast-ai/open-vast-ai-volumes-api/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Vast Ai Authentication](https://apis.io/security/vast-ai/vast-ai-authentication/)
+- [Vast Ai Domain Security](https://apis.io/security/vast-ai/vast-ai-domain-security/)
+- [Vast Ai Trust Center](https://apis.io/security/vast-ai/vast-ai-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Vast Ai Plans Pricing](https://apis.io/plans/vast-ai/vast-ai-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Vast Ai Rate Limits](https://apis.io/rate-limits/vast-ai/vast-ai-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Vast Ai Finops](https://apis.io/finops/vast-ai/vast-ai-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://vast.ai)
-- [Developer](https://docs.vast.ai)
 - [Documentation](https://docs.vast.ai)
-- [Portal](https://cloud.vast.ai)
-- [Sign Up](https://cloud.vast.ai/create)
-- [Login](https://cloud.vast.ai/login)
 - [Pricing](https://vast.ai/pricing)
-- [Blog](https://vast.ai/blog)
-- [Terms of Service](https://vast.ai/terms)
-- [Privacy Policy](https://vast.ai/privacy)
 - [Support](https://vast.ai/contact)
-- [GitHub Organization](https://github.com/vast-ai)
-- [LinkedIn](https://www.linkedin.com/company/vast-ai)
-- [C L I](https://github.com/vast-ai/vast-cli)
-- [SDK](https://github.com/vast-ai/vast-sdk)
-- [Samples](https://github.com/vast-ai/base-image)
-- [Features](undefined)
-- [G P Us](undefined)
-- [Integrations](undefined)
-- [L L Ms Txt](https://docs.vast.ai/llms.txt)
+- [Blog](https://vast.ai/blog)
+- [Terms of service](https://vast.ai/terms)
+- [Privacy policy](https://vast.ai/privacy)
+- [GitHub](https://github.com/vast-ai)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
-**URL:** https://apievangelist.com
+**Kin Score 49.1** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 56.5 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 52.4 |
+| Access clarity | 77.6 |
+
+**Agent readiness 39.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | verified |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vast-ai/](https://apis.io/providers/vast-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vast.ai: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vast-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
