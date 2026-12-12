@@ -90,12 +90,6 @@ Everything profiled for Vast.ai is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/vast-ai/](https://apis.io/graphqls/vast-ai/vast-ai-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -106,7 +100,24 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Vast Ai Agentic Access](https://apis.io/agentic-access/vast-ai/vast-ai-agentic-access/)
+- [Vast.ai Agentic Access](https://apis.io/agentic-access/vast-ai/vast-ai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Instance](https://apis.io/schemas/vast-ai/vast-ai-instance/)
+- [SimpleBooleanSuccessResponse](https://apis.io/schemas/vast-ai/vast-ai-simple-boolean-success-response/)
+- [SuccessResponse](https://apis.io/schemas/vast-ai/vast-ai-success-response/)
+- [Template](https://apis.io/schemas/vast-ai/vast-ai-template/)
+- [Volume](https://apis.io/schemas/vast-ai/vast-ai-volume/)
+- [VolumeOffer](https://apis.io/schemas/vast-ai/vast-ai-volume-offer/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vast Ai Context](https://apis.io/jsonld/vast-ai/vast-ai-context/)
 
 #### Collections (11)
 
@@ -124,31 +135,37 @@ Postman and Open Collection request collections.
 - [Vast.ai Accounts Templates API](https://apis.io/collections/vast-ai/open-vast-ai-templates-api/)
 - [Vast.ai Accounts Volumes API](https://apis.io/collections/vast-ai/open-vast-ai-volumes-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vast.ai API Rules](https://apis.io/rules/vast-ai/vast-ai-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Vast Ai Authentication](https://apis.io/security/vast-ai/vast-ai-authentication/)
-- [Vast Ai Domain Security](https://apis.io/security/vast-ai/vast-ai-domain-security/)
-- [Vast Ai Trust Center](https://apis.io/security/vast-ai/vast-ai-trust-center/)
+- [Vast.ai Authentication](https://apis.io/security/vast-ai/vast-ai-authentication/)
+- [Vast.ai Domain Security](https://apis.io/security/vast-ai/vast-ai-domain-security/)
+- [Vast.ai Trust Center](https://apis.io/security/vast-ai/vast-ai-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Vast Ai Plans Pricing](https://apis.io/plans/vast-ai/vast-ai-plans-pricing/)
+- [Vast.ai Plans Pricing](https://apis.io/plans/vast-ai/vast-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Vast Ai Rate Limits](https://apis.io/rate-limits/vast-ai/vast-ai-rate-limits/)
+- [Vast.ai Rate Limits](https://apis.io/rate-limits/vast-ai/vast-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Vast Ai Finops](https://apis.io/finops/vast-ai/vast-ai-finops/)
+- [Vast.ai Finops](https://apis.io/finops/vast-ai/vast-ai-finops/)
 
 ## Where to find this API
 
@@ -156,27 +173,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://vast.ai)
 - [Documentation](https://docs.vast.ai)
+- [Getting started](https://docs.vast.ai/guides/get-started/quickstart)
+- [API reference](https://docs.vast.ai/api-reference/introduction)
 - [Pricing](https://vast.ai/pricing)
 - [Support](https://vast.ai/contact)
 - [Blog](https://vast.ai/blog)
+- [Compliance](https://vast.ai/compliance)
 - [Terms of service](https://vast.ai/terms)
 - [Privacy policy](https://vast.ai/privacy)
 - [GitHub](https://github.com/vast-ai)
+- [Status](https://status.vast.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 49.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 55.4** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 56.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 70.1 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 77.6 |
+| Access clarity | 87.2 |
 
-**Agent readiness 39.0** — agent-ready (gated down from agent-native)
+**Agent readiness 41.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -192,7 +213,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -201,8 +222,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vast-ai/](https://apis.io/providers/vast-ai/).
 
