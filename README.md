@@ -72,7 +72,7 @@ Vast.ai is a decentralized GPU marketplace that matches buyers with 40+ datacent
 
 Everything profiled for Vast.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vast-ai/](https://apis.io/providers/vast-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (12)
 
 - [Vast.ai REST API](https://apis.io/apis/vast-ai/rest-api/) — The Vast.ai REST API is the control plane for the GPU marketplace. It supports searching offers across hosts, renting and managing instances, configuring…
 - [Vast.ai Accounts API](https://apis.io/apis/vast-ai/vast-ai-accounts-api/) — The Accounts API from Vast.ai — 13 operation(s) for accounts.
@@ -85,6 +85,7 @@ Everything profiled for Vast.ai is published on APIs.io rather than in this repo
 - [Vast.ai Team API](https://apis.io/apis/vast-ai/vast-ai-team-api/) — The Team API from Vast.ai — 9 operation(s) for team.
 - [Vast.ai Templates API](https://apis.io/apis/vast-ai/vast-ai-templates-api/) — The Templates API from Vast.ai — 1 operation(s) for templates.
 - [Vast.ai Volumes API](https://apis.io/apis/vast-ai/vast-ai-volumes-api/) — The Volumes API from Vast.ai — 4 operation(s) for volumes.
+- [Vast.ai Notifications API](https://apis.io/apis/vast-ai/vast-ai-notifications-api/) — The Notifications API from Vast.ai, for notifications.
 
 ### Published properties
 
